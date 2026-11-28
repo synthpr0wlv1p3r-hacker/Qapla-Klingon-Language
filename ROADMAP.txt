@@ -1,0 +1,19 @@
+Qapla' Language Roadmap
+
+DONE
+----
+tlhap  Variables
+jatlh  Print
+pak    Input
+chel   Add
+Qoch   Subtract
+boq    Multiply
+
+NEXT
+----
+Hab    Divide
+chov   Real IF statements
+taH    Loops
+Qum    Functions
+HIja'  True
+ghobe' False
